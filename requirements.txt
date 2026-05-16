@@ -1,0 +1,4 @@
+flask
+transformer
+torch
+hf_xet
